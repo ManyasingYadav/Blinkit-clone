@@ -3,6 +3,7 @@ import Categories from './components/categories'
 import Banner from './components/Banner'
 import './App.css'
 import Product from './components/Product'
+import Footer from './components/footer'
 
 function App() {
  
@@ -13,6 +14,7 @@ function App() {
      <Categories/>
      <Banner/>
      <Product/>
+     <Footer/>
     </div>
     
   )

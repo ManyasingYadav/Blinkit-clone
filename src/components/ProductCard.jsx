@@ -13,9 +13,15 @@ function ProductCard({ name, quantity, price, image }) {
       <p>{quantity}</p>
 
       <div className="product-bottom">
-        <span>₹{price}</span>
 
-        <button>Add</button>
+        <span className="product-price">
+          ₹{price}
+        </span>
+
+        <button className="add-button" onClick={()=>ongamepaddisconnected(product)}>
+          Add
+        </button>
+
       </div>
 
     </div>
